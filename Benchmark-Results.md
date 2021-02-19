@@ -1,6 +1,7 @@
 # Performance
 
-- [2021-02-19, `acfe655`, `rp_pico` (Cortex-M0+)](https://docs.google.com/spreadsheets/d/1DfWvsE0hqunHEY3esH7srvI0NTsKrWkQmJOQGMMQgFE/edit?usp=sharing)
+- [2021-02-19, `acfe655`, `rp_pico` (Cortex-M0+, Armv6-M)](https://docs.google.com/spreadsheets/d/1DfWvsE0hqunHEY3esH7srvI0NTsKrWkQmJOQGMMQgFE/edit?usp=sharing)
+- [2021-02-01, `6bfb68c4`, `maix` (Customized Rocket Core, RV64GC)](https://docs.google.com/spreadsheets/d/19ipdFeZjRpXX23UfVYVfzu5CXWXCgfd3zOT-YBjV_K4/edit?usp=sharing)
 
 # Code Size
 
