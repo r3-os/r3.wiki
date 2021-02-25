@@ -1,5 +1,7 @@
 # Performance
 
+- [2021-02-26, `41d3bbb`, `maix` (Based on Rocket Core, RV64GC), LTO enabled](https://docs.google.com/spreadsheets/d/1diPKcILJ5JrPFWyN7n8vvA3NSRURhua9-_bLyTCuYTM/edit?usp=sharing)
+- [2021-02-26, `41d3bbb`, `maix` (Based on Rocket Core, RV64GC), LTO enabled, compiled for RV64G](https://docs.google.com/spreadsheets/d/1kBvJ9GT23ouAA4RataC3BD9xaYXNp43De8AbgY0pU3A/edit?usp=sharing)
 - [2021-02-26, `9ab2183`, `nucleo_f401re` (Cortex-M4F, Armv7-M + DSP + FPU), LTO enabled](https://docs.google.com/spreadsheets/d/1pb8rs70iDO-yjRMFVQJRoudk5nmG5n9UpDOGfcrB0ak/edit?usp=sharing)
 - [2021-02-26, `9ab2183`, `rp_pico` (Cortex-M0+, Armv6-M), LTO enabled](https://docs.google.com/spreadsheets/d/1CmwdL9EsguygvbOs0DQoSqUpsHfvEcGNzyhmi4cDG0Y/edit?usp=sharing)
 - [2021-02-26, `9ab2183`, `nucleo_f401re` (Cortex-M4F, Armv7-M + DSP + FPU)](https://docs.google.com/spreadsheets/d/1oz7kD_tVq54vIwTpuf8H_S4FMOs_kyq4rcuFondeEXE/edit?usp=sharing)
