@@ -1,5 +1,6 @@
 # Performance
 
+- [2021-02-26, `9ab2183`, `rp_pico` (Cortex-M0+, Armv6-M)](https://docs.google.com/spreadsheets/d/19SEQ6bpOWaJh43MNlJ-HFLtc_ahgz3DvhdxcNbWrgsY/edit?usp=sharing)
 - [2021-02-19, `acfe655`, `rp_pico` (Cortex-M0+, Armv6-M)](https://docs.google.com/spreadsheets/d/1DfWvsE0hqunHEY3esH7srvI0NTsKrWkQmJOQGMMQgFE/edit?usp=sharing)
 - [2021-02-01, `6bfb68c4`, `maix` (Based on Rocket Core, RV64GC)](https://docs.google.com/spreadsheets/d/19ipdFeZjRpXX23UfVYVfzu5CXWXCgfd3zOT-YBjV_K4/edit?usp=sharing)
 
