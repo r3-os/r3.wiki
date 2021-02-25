@@ -1,8 +1,8 @@
 # Performance
 
-- [2021-02-26, `9ab2183`, `nucleo_f401re` (Cortex-M4, Armv7-M + DSP), LTO enabled](https://docs.google.com/spreadsheets/d/1pb8rs70iDO-yjRMFVQJRoudk5nmG5n9UpDOGfcrB0ak/edit?usp=sharing)
+- [2021-02-26, `9ab2183`, `nucleo_f401re` (Cortex-M4F, Armv7-M + DSP + FPU), LTO enabled](https://docs.google.com/spreadsheets/d/1pb8rs70iDO-yjRMFVQJRoudk5nmG5n9UpDOGfcrB0ak/edit?usp=sharing)
 - [2021-02-26, `9ab2183`, `rp_pico` (Cortex-M0+, Armv6-M), LTO enabled](https://docs.google.com/spreadsheets/d/1CmwdL9EsguygvbOs0DQoSqUpsHfvEcGNzyhmi4cDG0Y/edit?usp=sharing)
-- [2021-02-26, `9ab2183`, `nucleo_f401re` (Cortex-M4, Armv7-M + DSP)](https://docs.google.com/spreadsheets/d/1oz7kD_tVq54vIwTpuf8H_S4FMOs_kyq4rcuFondeEXE/edit?usp=sharing)
+- [2021-02-26, `9ab2183`, `nucleo_f401re` (Cortex-M4F, Armv7-M + DSP + FPU)](https://docs.google.com/spreadsheets/d/1oz7kD_tVq54vIwTpuf8H_S4FMOs_kyq4rcuFondeEXE/edit?usp=sharing)
 - [2021-02-26, `9ab2183`, `rp_pico` (Cortex-M0+, Armv6-M)](https://docs.google.com/spreadsheets/d/19SEQ6bpOWaJh43MNlJ-HFLtc_ahgz3DvhdxcNbWrgsY/edit?usp=sharing)
 - [2021-02-19, `acfe655`, `rp_pico` (Cortex-M0+, Armv6-M)](https://docs.google.com/spreadsheets/d/1DfWvsE0hqunHEY3esH7srvI0NTsKrWkQmJOQGMMQgFE/edit?usp=sharing)
 - [2021-02-01, `6bfb68c4`, `maix` (Based on Rocket Core, RV64GC)](https://docs.google.com/spreadsheets/d/19ipdFeZjRpXX23UfVYVfzu5CXWXCgfd3zOT-YBjV_K4/edit?usp=sharing)
