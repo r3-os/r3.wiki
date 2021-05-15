@@ -19,3 +19,4 @@ TBD
 - [ARM® RTX™ Real-Time Operating System](http://www.sase.com.ar/2013/files/2013/09/SASE2013-RTX_RTOS.pdf) — unknown Cortex-M variant
 - [FreeRTOS FAQ – Memory Usage, Boot Times & Context Switch Times](https://www.freertos.org/FAQMem.html)
 - Mazzi Y, Gaga A, Errahimi F (2021) Benchmarking and Comparison of Two Open-source RTOSs for Embedded Systems Based on ARM Cortex-M4 MCU. Indian Journal of Science and Technology 14(16): 1261-1273. https://doi.org/10.17485/IJST/v14i16.387
+- Ungurean I. Timing Comparison of the Real-Time Operating Systems for Small Microcontrollers. Symmetry. 2020; 12(4):592. https://dx.doi.org/10.3390/sym12040592
