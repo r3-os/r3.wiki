@@ -1,5 +1,6 @@
 ## Performance
 
+- [2021-10-21, `ad4954c`, `nucleo_f401re` (Cortex-M4F, Armv7-M + DSP + FPU), LTO enabled](https://docs.google.com/spreadsheets/d/1KEBYL3tm4BGQZbt9VayNjZ4p7_2gFXmfVub1rscyMCY/edit?usp=sharing)
 - [2021-10-21, `ad4954c`, `rp_pico` (Cortex-M0+, Armv6-M), LTO enabled](https://docs.google.com/spreadsheets/d/1zHqIr8CSWT2tCFzXRRczFSh6y92Ky0zBlnAQwhH-koQ/edit?usp=sharing)
 - [2021-04-01, `5464e43`, `rp_pico` (Cortex-M0+, Armv6-M), LTO enabled](https://docs.google.com/spreadsheets/d/1I4-hW-hW2FbafFvtkCCNGvL5Ka4eVJ7W7wOObm4FjKo/edit?usp=sharing)
 - [2021-02-26, `41d3bbb`, `maix` (Based on Rocket Core, RV64GC), LTO enabled](https://docs.google.com/spreadsheets/d/1diPKcILJ5JrPFWyN7n8vvA3NSRURhua9-_bLyTCuYTM/edit?usp=sharing)
