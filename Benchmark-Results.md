@@ -1,6 +1,8 @@
 ## Performance
 
 - [2022-02-23, `22b5314`, `rp_pico` (Cortex-M0+, Armv6-M), LTO enabled](https://docs.google.com/spreadsheets/d/1bmZotc-ISmCg8BuNzCc7QZuNqjL4ynNMzcrr9K9uiVY/edit?usp=sharing)
+- [2022-02-23, `22b5314`, `rp_pico` (Cortex-M0+, Armv6-M), LTO enabled, codegen-units=1](https://docs.google.com/spreadsheets/d/1uvsOfwoLbWWayGVX89D5gI679Vdi9Dx1YX324ieIEk8/edit?usp=sharing)
+- [2022-02-23, `22b5314`, `rp_pico` (Cortex-M0+, Armv6-M), LTO enabled, codegen-units=1, opt-level=z](https://docs.google.com/spreadsheets/d/1N3m_H8XmqwmJpW8_pd9HEpnrqHX9W48dS7nNe9-C9r0/edit?usp=sharing)
 - [2022-01-14, `89c3816`, `rp_pico` (Cortex-M0+, Armv6-M), LTO enabled](https://docs.google.com/spreadsheets/d/1Y0r2iLD8SUTymO1PGpOpcdkVM4wpxKSZUuo0HZPxRR4/edit?usp=sharing)
 - [2021-10-21, `ad4954c`, `maix` (Based on Rocket Core, RV64GC), LTO enabled](https://docs.google.com/spreadsheets/d/1S3KXM7m8sTGUitQnxPKwAtuZ5VDtPVZMfmlKSMwdfA4/edit?usp=sharing)
 - [2021-10-21, `ad4954c`, `maix` (Based on Rocket Core, RV64GC), LTO enabled, compiled for RV64G](https://docs.google.com/spreadsheets/d/1xPSbFozm-vByDx5Jf1K7djKCXkUbC7sycnwcpSL48lg/edit?usp=sharing)
